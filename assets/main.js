@@ -24,3 +24,16 @@ document.querySelectorAll('main section[id]').forEach((s) => observer.observe(s)
 
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Back-to-top button: show after scrolling past the hero
+const toTop = document.querySelector('.to-top');
+const onScroll = () => toTop.classList.toggle('show', window.scrollY > 500);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Make the back-to-top button land exactly at the top (ignores scroll-padding)
+toTop.addEventListener('click', (e) => {
+  e.preventDefault();
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+});

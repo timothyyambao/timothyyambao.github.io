@@ -143,3 +143,71 @@ p { margin: 0 0 1rem; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Experience showcase */
+.case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.case { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.case-org { text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; font-weight: 700; color: var(--accent); margin-bottom: .5rem; }
+.case h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+.case dl { margin: 0 0 1.25rem; font-size: .95rem; }
+.case dt { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.case dd { margin: .1rem 0 .8rem; }
+.case .tags { margin-top: auto; }
+.career { margin-top: 3rem; }
+.career h3 { margin-bottom: 1rem; }
+.career-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.career-list li { border-top: 3px solid var(--accent); padding-top: .75rem; font-size: .92rem; }
+.career-list strong { display: block; color: var(--ink); }
+.career-list span { color: var(--muted); }
+
+/* Outside of work */
+.life-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.life-card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+.life-icon { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 1.2rem; margin-bottom: .9rem; }
+.life-card h3 { margin-bottom: .5rem; }
+.life-card p { font-size: .95rem; margin: 0; }
+.facts { margin-top: 2rem; }
+.facts h3 { margin-bottom: .6rem; }
+.facts ul { margin: 0; padding-left: 1.1rem; }
+
+@media (max-width: 900px) {
+  .case-grid, .life-grid { grid-template-columns: 1fr; }
+  .career-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* What I do pillars (in the navy band) */
+.impact { padding: 3rem 0; }
+.pillars-eyebrow { color: #5eead4; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+.pillar-num { display: block; font-size: .85rem; font-weight: 700; letter-spacing: .08em; color: #5eead4; margin-bottom: .5rem; }
+.pillar h3 { color: #fff; font-size: 1.2rem; margin-bottom: .5rem; }
+.pillar p { font-size: .95rem; line-height: 1.55; margin: 0; color: #cbd5e1; }
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: 1fr; gap: 1.75rem; }
+}
+
+/* 4 pillars + back to top */
+.pillars { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+@media (max-width: 900px) { .pillars { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
+.to-top {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 60; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--navy); color: #fff; text-decoration: none; font-size: 1.2rem; font-weight: 700;
+  box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .15s ease;
+}
+.to-top.show { opacity: 1; pointer-events: auto; }
+.to-top:hover { transform: translateY(-2px); background: #173b5f; }
+
+/* Company logos */
+.logo { display: inline-block; object-fit: contain; border-radius: 6px; background: #fff; border: 1px solid var(--line); padding: 2px; }
+.case-org { display: flex; align-items: center; gap: .5rem; }
+.career-list .logo { margin-bottom: .5rem; }
+
+/* Outside-of-work photos */
+.life-card { display: flex; flex-direction: column; }
+.life-photo { margin: -1.5rem -1.5rem 1.25rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; background: var(--bg-alt); }
+.life-photo img { width: 100%; height: 100%; object-fit: cover; }
+.life-photo figcaption { display: none; }
+.life-photo.empty { display: grid; place-items: center; border-bottom: 2px dashed var(--line); }
+.life-photo.empty img { display: none; }
+.life-photo.empty figcaption { display: block; font-size: .85rem; color: var(--muted); padding: 1rem; text-align: center; }

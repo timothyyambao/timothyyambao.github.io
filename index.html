@@ -30,9 +30,9 @@
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
+        <!-- <a href="#projects">Projects</a> -->
+        <a href="#life">Outside work</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-small" href="resume/Timothy_Yambao_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </nav>
     </div>
   </header>
@@ -48,7 +48,6 @@
           <div class="cta">
             <a class="btn" href="resume/Timothy_Yambao_Resume.pdf" target="_blank" rel="noopener">View resume</a>
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/timothyyambao/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn-ghost" href="mailto:timothyyambao@gmail.com">Email me</a>
           </div>
           <p class="meta">Orange County, CA · Open to Data Analyst and BI Analyst roles (remote, hybrid, or on-site)</p>
         </div>
@@ -58,13 +57,28 @@
       </div>
     </section>
 
-    <!-- IMPACT -->
-    <section class="impact" aria-label="Selected results">
-      <div class="wrap stats">
-        <div class="stat"><span class="num">20+</span><span class="label">redundant dashboards consolidated into trusted sources of truth</span></div>
-        <div class="stat"><span class="num">~35%</span><span class="label">lift in on-time home delivery, Q1 '24 to Q1 '25</span></div>
-        <div class="stat"><span class="num">15%</span><span class="label">reduction in average construction cycle time</span></div>
-        <div class="stat"><span class="num">~$1M</span><span class="label">projected annual savings from process analysis</span></div>
+    <!-- WHAT I DO -->
+    <section class="impact" aria-labelledby="what-i-do">
+      <div class="wrap">
+        <p class="eyebrow pillars-eyebrow" id="what-i-do">What I do</p>
+        <div class="pillars">
+          <div class="pillar">
+            <h3>Build data people trust</h3>
+            <p>SQL models and clean metric definitions, so every team works from one verified source instead of five competing dashboards.</p>
+          </div>
+          <div class="pillar">
+            <h3>Start with the right question</h3>
+            <p>I sit down with the teams and stakeholders first, asking questions until the real problem is clear, before I build anything.</p>
+          </div>
+          <div class="pillar">
+            <h3>Make it make sense</h3>
+            <p>Dashboards, newsletters, and plain-English stories that connect the numbers to the decisions leaders actually need to make.</p>
+          </div>
+          <div class="pillar">
+            <h3>Automate the busywork</h3>
+            <p>Scheduled reports, scripts, and AI agents that hand teams the answer before they have to ask for it.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -75,63 +89,93 @@
         <div class="prose">
           <p>I'm a data analyst who cares about the "so what." My work sits between the people who build data systems and the operations and executive teams who make decisions with them. I build the SQL models, Looker dashboards, and automations, and then I make sure people actually understand and use what the numbers are saying.</p>
           <p>Most recently at <strong>Airvet</strong>, I cleaned up a sprawl of 20+ overlapping dashboards into one verified source per team, built the data models used to benchmark 90+ enterprise partners, and ran a biweekly data newsletter that taught metric definitions across the company. Before that, at <strong>Homebound</strong> and <strong>Better Mortgage</strong>, I used data to change how work got done: shorter construction cycle times, more homes delivered on time, and leaner operations.</p>
-          <p>Lately I've been building conversational AI agents on top of company data so teammates can ask questions in plain English instead of filing a ticket.</p>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- EXPERIENCE: showcase of past work -->
     <section id="experience" class="section alt">
       <div class="wrap">
-        <h2>Experience</h2>
-        <ol class="timeline">
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3>Data Analyst</h3>
-                <p class="company">Airvet <span class="muted">· Pet health tech · Irvine, CA</span></p>
-              </div>
-              <p class="dates">Oct 2025 – Dec 2026</p>
-            </div>
-            <ul>
-              <li>Built and maintained Looker dashboards for Customer Success, Clinical Operations, and Marketing, consolidating 20+ redundant dashboards into a single verified source per team.</li>
-              <li>Designed and deployed SQL data models that became the source of truth for benchmarking 90+ enterprise partners on user adoption and utilization.</li>
-              <li>Launched and ran a biweekly data newsletter for ~85 employees across every department (20+ issues), tying metric changes to specific initiatives and teaching metric definitions company-wide.</li>
-              <li>Built conversational AI agents (Claude, Gemini) connected to company data, letting team members pull metrics and reports in plain English and cutting down ad hoc data requests to the analytics team.</li>
-            </ul>
-          </li>
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3>Business Analyst</h3>
-                <p class="company">Homebound Technologies <span class="muted">· Construction tech · Irvine, CA</span></p>
-              </div>
-              <p class="dates">Jun 2022 – Oct 2025</p>
-            </div>
-            <ul>
-              <li>Designed and rolled out cross-functional process improvements to late-stage home option changes, reducing average construction cycle times by 15%.</li>
-              <li>Automated operational and executive reporting with Looker, Python, and Google Apps Script, delivering real-time KPIs to 9 executive leadership team members and saving ~3-5 hours per week of manual reporting.</li>
-              <li>Analyzed historical construction schedule and project data to guide strategic planning and project management, helping improve on-time home delivery by ~35% from Q1 '24 to Q1 '25.</li>
-              <li>Built and distributed an automated weekly business review tear sheet delivering company performance metrics to all 120 employees every week.</li>
-            </ul>
-          </li>
-          <li class="job">
-            <div class="job-head">
-              <div>
-                <h3>Strategy &amp; Operations Associate</h3>
-                <p class="company">Better Mortgage <span class="muted">· Fintech · Irvine, CA</span></p>
-              </div>
-              <p class="dates">Feb 2020 – Apr 2022</p>
-            </div>
-            <ul>
-              <li>Identified automation and offshoring opportunities through operational process analysis, projecting ~$1M in annual cost savings.</li>
-              <li>Built and maintained performance dashboards tracking 250+ employees, enabling leadership to spot trends and make staffing and productivity decisions.</li>
-            </ul>
-          </li>
-        </ol>
-        <div class="edu">
-          <h3>Education</h3>
-          <p><strong>Bachelor of Arts, Sociology</strong> · University of California, Irvine</p>
+        <h2>Work I'm proud of</h2>
+        <p class="section-intro">A few things I've built and fixed over the years: what the problem was, what I did about it, and what changed.</p>
+
+        <div class="case-grid">
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/airvet.png" alt="" width="22" height="22">Airvet · Data Analyst</p>
+            <h3>One trusted dashboard per team, instead of 20+</h3>
+            <dl>
+              <dt>The problem</dt><dd>Customer Success, Clinical Operations and Marketing were working from 20+ overlapping dashboards that didn't agree with each other.</dd>
+              <dt>What I did</dt><dd>Rebuilt their reporting in Looker on a single set of verified definitions, and retired the duplicates.</dd>
+              <dt>What changed</dt><dd>Each team got one source of truth they could rely on, and fewer arguments about whose number was right.</dd>
+            </dl>
+            <ul class="tags"><li>Looker</li><li>LookML</li><li>SQL</li></ul>
+          </article>
+
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/airvet.png" alt="" width="22" height="22">Airvet · Data Analyst</p>
+            <h3>A data newsletter people actually read</h3>
+            <dl>
+              <dt>The problem</dt><dd>People across the company saw metrics move but didn't know why, or what the metrics even meant.</dd>
+              <dt>What I did</dt><dd>Started a biweekly newsletter that tied each change in the numbers to a specific initiative and explained the definitions behind them.</dd>
+              <dt>What changed</dt><dd>20+ issues sent to ~85 employees in every department, building shared data literacy across the company.</dd>
+            </dl>
+            <ul class="tags"><li>Data storytelling</li><li>Communication</li></ul>
+          </article>
+
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/airvet.png" alt="" width="22" height="22">Airvet · Data Analyst</p>
+            <h3>Ask the data in plain English</h3>
+            <dl>
+              <dt>The problem</dt><dd>Simple questions about metrics were landing in the analytics team's queue as ad hoc requests.</dd>
+              <dt>What I did</dt><dd>Built conversational AI agents with Claude and Gemini, connected to company data.</dd>
+              <dt>What changed</dt><dd>Teammates can pull metrics and reports themselves by asking a question, and fewer requests reach the analytics team.</dd>
+            </dl>
+            <ul class="tags"><li>Claude</li><li>Gemini</li><li>Conversational analytics</li></ul>
+          </article>
+
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/airvet.png" alt="" width="22" height="22">Airvet · Data Analyst</p>
+            <h3>Benchmarking 90+ enterprise partners</h3>
+            <dl>
+              <dt>The problem</dt><dd>There was no consistent way to compare how enterprise partners were adopting and using the product.</dd>
+              <dt>What I did</dt><dd>Designed and deployed the SQL data models behind partner adoption and utilization.</dd>
+              <dt>What changed</dt><dd>Those models became the source of truth for benchmarking 90+ partners.</dd>
+            </dl>
+            <ul class="tags"><li>SQL</li><li>Data modeling</li></ul>
+          </article>
+
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/homebound.png" alt="" width="22" height="22">Homebound · Business Analyst</p>
+            <h3>Getting homes delivered on time</h3>
+            <dl>
+              <dt>The problem</dt><dd>Homes were finishing late, and late-stage option changes were dragging out construction.</dd>
+              <dt>What I did</dt><dd>Analyzed historical schedule and project data to guide planning, and redesigned the process for late-stage option changes with teams across the company.</dd>
+              <dt>What changed</dt><dd>On-time delivery improved ~35% from Q1 '24 to Q1 '25, and average construction cycle time dropped 15%.</dd>
+            </dl>
+            <ul class="tags"><li>Process improvement</li><li>Analysis</li></ul>
+          </article>
+
+          <article class="case">
+            <p class="case-org"><img class="logo" src="img/logos/homebound.png" alt="" width="22" height="22">Homebound · Business Analyst</p>
+            <h3>Reporting that runs itself</h3>
+            <dl>
+              <dt>The problem</dt><dd>Executive and company reporting was assembled by hand every week.</dd>
+              <dt>What I did</dt><dd>Automated it with Looker, Python and Google Apps Script, including a weekly business review tear sheet.</dd>
+              <dt>What changed</dt><dd>Real-time KPIs for the 9-person executive team, a weekly scorecard for all 120 employees, and 3-5 hours a week of manual work saved.</dd>
+            </dl>
+            <ul class="tags"><li>Python</li><li>Apps Script</li><li>Looker</li></ul>
+          </article>
+
+        </div>
+
+        <div class="career">
+          <h3>Where I've worked</h3>
+          <ul class="career-list">
+            <li><img class="logo" src="img/logos/uci.svg" alt="" width="28" height="28"><strong>UC Irvine</strong><span>B.A., Sociology</span></li>
+            <li><img class="logo" src="img/logos/better.png" alt="" width="28" height="28"><strong>Better Mortgage</strong><span>Strategy &amp; Operations Associate · Feb 2020 – Apr 2022</span></li>
+            <li><img class="logo" src="img/logos/homebound.png" alt="" width="28" height="28"><strong>Homebound Technologies</strong><span>Business Analyst · Jun 2022 – Oct 2025</span></li>
+            <li><img class="logo" src="img/logos/airvet.png" alt="" width="28" height="28"><strong>Airvet</strong><span>Data Analyst · Oct 2025 – Dec 2026</span></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -170,7 +214,8 @@
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects" class="section alt">
+    <!-- Hidden for now: remove the "hidden" attribute (and restore the nav link) to show it again. -->
+    <section id="projects" class="section alt" hidden>
       <div class="wrap">
         <h2>Portfolio projects</h2>
         <p class="section-intro">Public case studies built with open data, so you can see how I work from question to answer. New projects are on the way.</p>
@@ -204,6 +249,40 @@
       </div>
     </section>
 
+    <!-- OUTSIDE WORK -->
+    <section id="life" class="section alt">
+      <div class="wrap">
+        <h2>Outside of work</h2>
+        <p class="section-intro">Simply put, I'm a coffee-obsessed dog dad who loves to tinker around.</p>
+        <div class="life-grid">
+          <article class="life-card">
+            <!-- Photo (add later): save as img/life/coffee.jpg, then uncomment the line below.
+            <figure class="life-photo"><img src="img/life/coffee.jpg" alt="Coffee" loading="lazy" onerror="this.parentElement.classList.add('empty')"><figcaption>Add a photo: img/life/coffee.jpg</figcaption></figure>
+            -->
+            <span class="life-icon" aria-hidden="true">☕</span>
+            <h3>Coffee</h3>
+            <p>During the pandemic, I found myself in a deep rabbit hole trying to perfect an espresso shot pull.</br> I've found myself travelling to other cities like Portland or even countries like Japan just to see how I can improve to get a better cup in the morning.</p>
+          </article>
+          <article class="life-card">
+            <!-- Photo (add later): save as img/life/homelab.jpg, then uncomment the line below.
+            <figure class="life-photo"><img src="img/life/homelab.jpg" alt="My homelab server" loading="lazy" onerror="this.parentElement.classList.add('empty')"><figcaption>Add a photo: img/life/homelab.jpg</figcaption></figure>
+            -->
+            <span class="life-icon" aria-hidden="true">🖥️</span>
+            <h3>Homelabbing</h3>
+            <p>As someone who's obsessed with tinkering, I turned an old gaming laptop I had lying around into a full Ubuntu home server. </br> I love running automations and using locally hosted services to make my life just a little bit easier.</p>
+          </article>
+          <article class="life-card">
+            <!-- Photo (add later): save as img/life/leon.jpg, then uncomment the line below.
+            <figure class="life-photo"><img src="img/life/leon.jpg" alt="Leon, my shih tzu mix" loading="lazy" onerror="this.parentElement.classList.add('empty')"><figcaption>Add a photo: img/life/leon.jpg</figcaption></figure>
+            -->
+            <span class="life-icon" aria-hidden="true">🐶</span>
+            <h3>Being dad to Leon</h3>
+            <p>Leon is my 9-year-old shih tzu mix. When I'm not working, drinking coffee, or tinkering with my homelab, I'm usually out on a walk with this little guy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="wrap">
@@ -224,6 +303,8 @@
       <p>© <span id="year">2026</span> Timothy Yambao · Orange County, CA</p>
     </div>
   </footer>
+
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 
   <script src="assets/main.js" defer></script>
 </body>
