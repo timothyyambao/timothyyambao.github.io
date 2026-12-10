@@ -1,12 +1,24 @@
-# timothyyambao.github.io
+# Timothy Yambao | Data Analyst & BI Analyst
 
-Personal portfolio site for Timothy Yambao, Data Analyst and BI Analyst. Live at https://timothyyambao.github.io/.
+Hi, thanks for stopping by! This repository is the source code for my personal website.
 
-Plain HTML, CSS, and a little JavaScript. No build step: edit the files and push to `master`, and the GitHub Pages workflow in `.github/workflows/static.yml` deploys it.
+**👉 View the live site: [timothyyambao.github.io](https://timothyyambao.github.io/)**
 
-- `index.html`: all page content (about, experience, skills, projects, contact)
-- `assets/style.css`, `assets/main.js`: styles and the mobile menu
-- `img/profile.jpg`: headshot
-- `resume/Timothy_Yambao_Resume.pdf`: the resume linked from the site; replace it to update
+## About me
 
-To add a portfolio project, copy one of the cards in the Projects section of `index.html`, remove the `soon` class and the "Coming soon" badge, and add links to the dashboard, notebook, or repo.
+I'm a Data Analyst based in Orange County, CA, with nearly 7 years in analytics, BI, and operations across pet health tech, construction tech, and fintech. I build SQL models, Looker dashboards, and automations, and I bridge the gap between engineering teams and the leaders who rely on their data.
+
+On the site you'll find:
+
+- **What I do:** how I approach data work, from understanding the problem to automating the answer
+- **Work I'm proud of:** a few projects from Airvet and Homebound, with the problem, what I did, and what changed
+- **Skills:** SQL, Looker, Python, and the tools I use day to day
+- **Outside of work:** coffee, homelabbing, and my dog Leon
+
+## Get in touch
+
+I'm currently looking for Data Analyst and Business Intelligence Analyst roles. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/timothyyambao/), or you can grab my resume from the [website](https://timothyyambao.github.io/).
+
+## About this site
+
+The site is plain HTML, CSS, and a little JavaScript, with no frameworks or build step, and it's hosted on GitHub Pages. Feel free to look around the code.
